@@ -1,20 +1,20 @@
 {
-  "name": "simplesat",
-  "package": "simplesat",
-  "version": "1.0.0",
-  "title": "مكتبة simplesat — مكتبة simplesat للغة APL للغة APL",
-  "description": "مكتبة simplesat للغة APL. كلمات عربية للغة APL تلف حزمة simplesat.",
-  "entry": "simplesat_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "simplesat"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "simplesat"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-simplesat"
+ "name": "simplesat",
+ "package": "simplesat",
+ "version": "1.0.0",
+ "title": "مكتبة simplesat للغة APL",
+ "description": "مكتبة simplesat للغة APL. كلمات عربية للغة APL تلف حزمة simplesat.",
+ "entry": "simplesat_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "simplesat"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "simplesat"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-simplesat"
 }
